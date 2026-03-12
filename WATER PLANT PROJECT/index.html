@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poojitha Water Plant</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:url("https://images.unsplash.com/photo-1501594907352-04cda38ebc29") no-repeat center/cover;
+color:white;
+}
+
+.overlay{
+background:rgba(0,0,0,0.65);
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* SERVICES */
+
+.container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:25px;
+border-radius:15px;
+width:260px;
+text-align:center;
+backdrop-filter:blur(10px);
+}
+
+.card img{
+width:80px;
+margin-bottom:10px;
+}
+
+/* PRICE */
+
+.price{
+text-align:center;
+padding:40px;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:60%;
+background:rgba(255,255,255,0.2);
+}
+
+td,th{
+padding:15px;
+border:1px solid white;
+}
+
+/* ORDER */
+
+.order{
+text-align:center;
+padding:40px;
+}
+
+input,select{
+width:250px;
+padding:10px;
+margin:10px;
+border:none;
+border-radius:8px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+margin:5px;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+.call{
+background:white;
+color:#0072ff;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:rgba(0,0,0,0.7);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<nav>
+
+<div class="logo">💧 Poojitha Water Plant</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#price">Price</a></li>
+<li><a href="#order">Order</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Poojitha Water Plant</h1>
+
+<p>Managed by Ponnam Subbarao</p>
+
+<p>Pure Drinking Water Supply for Homes, Offices & Functions</p>
+
+</section>
+
+<div class="container" id="services">
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+
+<h3>20L Drinking Water</h3>
+
+<p>Pure mineral drinking water can.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/3105/3105823.png">
+
+<h3>Cool Water</h3>
+
+<p>Cooling water supply for events.</p>
+
+</div>
+
+</div>
+
+<section class="price" id="price">
+
+<h2>Water Price List</h2>
+
+<br>
+
+<table>
+
+<tr>
+<th>Water Type</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>20L Drinking Water Can</td>
+<td>₹20</td>
+</tr>
+
+<tr>
+<td>Cool Water</td>
+<td>₹50</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="order" id="order">
+
+<h2>Order Water</h2>
+
+<input type="text" id="name" placeholder="Your Name"><br>
+
+<input type="text" id="phone" placeholder="Phone Number"><br>
+
+<select id="type">
+
+<option>20L Drinking Water - ₹20</option>
+<option>Cool Water - ₹50</option>
+
+</select><br>
+
+<input type="number" id="qty" placeholder="Number of Cans"><br>
+
+<button class="whatsapp" onclick="orderNow()">Order on WhatsApp</button>
+
+<button class="call" onclick="callNow()">Call Now</button>
+
+</section>
+
+<footer>
+
+💧 <b>Poojitha Water Plant</b>  
+<br>
+Managed by <b>Ponnam Subbarao</b>  
+<br>
+📞 9908325979  
+<br>
+Telangana, Khammam, Jayanagar Colony, Ballepalli Road No 26
+
+</footer>
+
+</div>
+
+<script>
+
+function orderNow(){
+
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let type=document.getElementById("type").value;
+let qty=document.getElementById("qty").value;
+
+let message=`Hello Poojitha Water Plant,%0A
+Name: ${name}%0A
+Phone: ${phone}%0A
+Water Type: ${type}%0A
+Cans: ${qty}`;
+
+window.open(`https://wa.me/919908325979?text=${message}`);
+
+}
+
+function callNow(){
+
+window.location.href="tel:9908325979";
+
+}
+
+</script>
+
+</body>
+</html>
